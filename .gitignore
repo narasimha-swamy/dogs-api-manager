@@ -1,0 +1,26 @@
+# Binary
+dogs-api
+dogs-api.exe
+server.exe
+
+# Test artifacts
+screenshots/
+test_browser.py
+cmd/server/data/
+
+# Test coverage
+coverage.out
+coverage.html
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env

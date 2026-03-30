@@ -1,0 +1,9 @@
+.git
+*.md
+!README.md
+coverage.out
+coverage.html
+dogs-api
+dogs-api.exe
+.idea/
+.vscode/

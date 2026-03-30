@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: dogs-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PORT
+        value: 8080
+      - key: GIN_MODE
+        value: release
+      - key: DATA_PATH
+        value: /app/data/dogs.json
